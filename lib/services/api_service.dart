@@ -19,10 +19,10 @@ class ApiService {
         final AndroidDeviceInfo androidInfo = await deviceInfo.androidInfo;
         
         if (androidInfo.isPhysicalDevice) {
-          // Physical device over USB requires adb reverse tcp:3000 tcp:3000
+          // url for  Physical device over USB
           baseUrl = 'http://127.0.0.1:3000/api';
         } else {
-          // Emulator can natively access host localhost
+          // url for emulator
           baseUrl = 'http://10.0.2.2:3000/api';
         }
       } else {
